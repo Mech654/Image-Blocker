@@ -3,5 +3,4 @@
 
 ### If the add-on is not reliable let me know, or even better fix it yourself
 
-
-*Link to add-on will come soon*
+[Extension Link](https://addons.mozilla.org/en-US/firefox/addon/image-blacklist/)
